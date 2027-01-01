@@ -1,1 +1,1 @@
-<img alt="Urd: version control built for AI agents" src="https://raw.githubusercontent.com/urd-scm/.github/main/profile/urd-banner.svg" width="100%">
+<img alt="Urd: version control built for AI agents" src="https://raw.githubusercontent.com/urd-vcs/.github/main/profile/urd-banner.svg" width="100%">
